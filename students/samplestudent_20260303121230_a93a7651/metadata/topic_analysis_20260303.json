@@ -1,0 +1,15 @@
+{
+  "student_id": "samplestudent_20260303121230_a93a7651",
+  "selected_topics": [
+    "Data Wrangling with Pandas, NumPy, and Jupyter"
+  ],
+  "selected_pdfs": [
+    "Python_for_Data_Anal..._20260303_121312.pdf"
+  ],
+  "context_length": 44383,
+  "topic_distribution": {},
+  "estimated_questions_per_topic": {
+    "Data Wrangling with Pandas, NumPy, and Jupyter": 20
+  },
+  "analyzed_at": "2026-03-03T12:14:49.576210"
+}

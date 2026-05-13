@@ -1,0 +1,17 @@
+{
+  "student_id": "samplestudent_20260303121230_a93a7651",
+  "name": "SampleStudent",
+  "created_at": "2026-03-03T12:12:30.888316",
+  "last_active": "2026-03-03T12:13:12.512542",
+  "total_pdfs": 1,
+  "total_tests": 0,
+  "pdfs": [
+    {
+      "name": "Python_for_Data_Anal..._20260303_121312.pdf",
+      "original_name": "Python_for_Data_Anal....pdf",
+      "size": 3080945,
+      "uploaded_at": "2026-03-03T12:13:12.512542",
+      "path": "students\\samplestudent_20260303121230_a93a7651\\pdfs\\Python_for_Data_Anal..._20260303_121312.pdf"
+    }
+  ]
+}

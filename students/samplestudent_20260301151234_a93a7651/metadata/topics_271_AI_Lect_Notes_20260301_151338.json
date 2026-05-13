@@ -1,0 +1,66 @@
+{
+  "topics": [
+    {
+      "name": "obvious to mention.",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "Representing Instance and ISA Relationships",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "reasoning called property inheritance.",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "Class",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "Instance",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "Necessary",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "LECTURE NOTES",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "ARTIFICIAL INTELLIGENCE",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "PREPARED BY",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "DR. PRASHANTA KUMAR PATRA",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    }
+  ],
+  "source": "pinecone-metadata",
+  "chunks_used": 8
+}

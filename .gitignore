@@ -1,0 +1,97 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code / PyCharm
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# =========================
+# Machine Learning / Deep Learning
+# =========================
+
+# Model files
+*.h5
+*.hdf5
+*.keras
+*.ckpt
+*.pth
+*.pt
+*.pkl
+*.joblib
+*.sav
+*.onnx
+*.pb
+*.tflite
+
+# TensorFlow
+checkpoint
+events.out.tfevents.*
+
+# PyTorch
+runs/
+wandb/
+
+# HuggingFace
+cache/
+.huggingface/
+
+# ML datasets
+data/
+datasets/
+
+# Training outputs
+outputs/
+results/
+logs/
+checkpoints/
+
+# Large CSVs and generated files
+*.csv
+*.tsv
+*.parquet
+
+# =========================
+# Media / Generated Files
+# =========================
+*.mp4
+*.avi
+*.mov
+*.png
+*.jpg
+*.jpeg
+
+# =========================
+# Deployment
+# =========================
+*.sqlite3
+instance/

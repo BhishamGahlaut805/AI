@@ -1,0 +1,48 @@
+{
+  "pdf_topics": {
+    "Python_for_Data_Anal..._20260303_121312.pdf": {
+      "topics": [
+        "Data",
+        "Python",
+        "Learning",
+        "Analysis",
+        "Python for Data Analysis",
+        "THIRD EDITION",
+        "Data Wrangling with Pandas, NumPy, and Jupyter",
+        "Wes McKinneyPython for Data Analysis",
+        "skip these chapters",
+        "Have"
+      ],
+      "subtopics": [],
+      "extracted_at": "2026-03-03T12:14:22.941130",
+      "topic_source": "pinecone-metadata"
+    }
+  },
+  "all_topics": [
+    "Analysis",
+    "Data",
+    "Data Wrangling with Pandas, NumPy, and Jupyter",
+    "Have",
+    "Learning",
+    "Python",
+    "Python for Data Analysis",
+    "THIRD EDITION",
+    "Wes McKinneyPython for Data Analysis",
+    "skip these chapters"
+  ],
+  "recommended_topics": [
+    "Data",
+    "Python",
+    "Learning",
+    "Analysis",
+    "Python for Data Analysis",
+    "THIRD EDITION",
+    "Data Wrangling with Pandas, NumPy, and Jupyter",
+    "Wes McKinneyPython for Data Analysis",
+    "skip these chapters",
+    "Have"
+  ],
+  "topic_source": "pinecone+llama2",
+  "cache_version": 3,
+  "cached_at": "2026-03-03T12:14:22.943192"
+}

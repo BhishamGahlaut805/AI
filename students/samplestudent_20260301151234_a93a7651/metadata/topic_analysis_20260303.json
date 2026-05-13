@@ -1,0 +1,19 @@
+{
+  "student_id": "samplestudent_20260301151234_a93a7651",
+  "selected_topics": [
+    "Representing Instance and ISA Relationships",
+    "reasoning called property inheritance",
+    "Class"
+  ],
+  "selected_pdfs": [
+    "271_AI_Lect_Notes_20260301_151338.pdf"
+  ],
+  "context_length": 263660,
+  "topic_distribution": {},
+  "estimated_questions_per_topic": {
+    "Representing Instance and ISA Relationships": 6,
+    "reasoning called property inheritance": 6,
+    "Class": 6
+  },
+  "analyzed_at": "2026-03-03T12:06:45.817897"
+}

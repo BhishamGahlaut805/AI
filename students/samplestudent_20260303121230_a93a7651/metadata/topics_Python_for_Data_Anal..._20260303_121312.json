@@ -1,0 +1,66 @@
+{
+  "topics": [
+    {
+      "name": "Data",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "Python",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "Learning",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "Analysis",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "Python for Data Analysis",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "THIRD EDITION",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "Data Wrangling with Pandas, NumPy, and Jupyter",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "Wes McKinneyPython for Data Analysis",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "skip these chapters.",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    },
+    {
+      "name": "Have",
+      "subtopics": [],
+      "confidence": 0.62,
+      "page_count": 1
+    }
+  ],
+  "source": "pinecone-metadata",
+  "chunks_used": 8
+}
